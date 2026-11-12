@@ -1,0 +1,2 @@
+[Download](https://github.com/ohmybahgosh/LG-USB-2-ETH0/releases/latest) · [Ask a question](https://github.com/ohmybahgosh/LG-USB-2-ETH0/discussions/new?category=q-a) · [Report a bug](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/new?template=bug-report.yml)
+[LG-USB-2-ETH0](https://github.com/ohmybahgosh/LG-USB-2-ETH0) by [OhMyBahGosh](https://ohmybahgosh.dev) · MIT · Not affiliated with LG Electronics.  Something wrong on this page?  [Say so in Discussions](https://github.com/ohmybahgosh/LG-USB-2-ETH0/discussions).
